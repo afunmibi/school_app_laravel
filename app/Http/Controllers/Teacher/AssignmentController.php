@@ -1,0 +1,14 @@
+<?php
+
+namespace App\Http\Controllers\Teacher;
+
+use App\Http\Controllers\Controller;
+use Illuminate\Http\Request;
+
+class AssignmentController extends Controller
+{
+    public function index()
+    {
+        return \Inertia\Inertia::render('Teacher/Assignments/Index');
+    }
+}
